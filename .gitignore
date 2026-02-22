@@ -1,0 +1,20 @@
+# dbt folders
+target/
+dbt/my_project/logs/
+dbt/my_project/dbt_packages/
+dbt/my_project/dbt_modules/
+
+# Airflow folders
+logs/
+airflow-logs/
+__pycache__/
+*.pyc
+
+# Secrets and environment variables
+.env
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+postgres/data/
